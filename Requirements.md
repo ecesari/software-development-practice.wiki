@@ -30,3 +30,13 @@
 1. The system cannot have any illegal documents or services
 1. Users can flag a service
 1. A service that has flags above a limit must be reviewed by an admin
+1. Users should enter location, e-mail, address, password short bio what they're good at and what they would like to learn when they sign up
+1. Users can upload a picture of themselves but that is not optional
+1. Offerings should have a location information
+1. Admins can review complaints
+1. Admins can remove offerings and users
+1. Admins can reset the balance of users
+1. Admins have access to all user information
+1. The users can have different badges
+1. After a service completes users can provide feedback
+1. Feed backs should affect the reputation of the users
