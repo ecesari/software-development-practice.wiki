@@ -26,3 +26,7 @@
 1. The users must be able to sign-in
 1. The system shall have a search function where users can search services
 1. The users shall request services when no results are found in search
+1. The system can be a web application or a mobile application
+1. The system cannot have any illegal documents or services
+1. Users can flag a service
+1. A service that has flags above a limit must be reviewed by an admin
