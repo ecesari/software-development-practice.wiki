@@ -82,3 +82,4 @@ The requirements are categorized into following topics:
 ## Homepage and Feed
 1. Homepage should contain a link to user page and a feed
 1. If the user is signed-in the feed displays the events and services created by the users that they follow
+1. If a guest enters the system they see a list of services and events ordered from newest to oldest
