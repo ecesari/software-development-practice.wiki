@@ -1,4 +1,3 @@
-#   Requirement Categorization
 The requirements are categorized into following topics:
 * System Requirements
 * Registration and Authentication
