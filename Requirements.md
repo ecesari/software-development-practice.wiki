@@ -36,6 +36,9 @@ The requirements are categorized into following topics:
 1. Users' geolocation will be retrieved after being created and added to their profile
 1. Users should have the option to delete their profile
 1. The users can block other users from following them
+1. Users can message other users
+1. Users should be able to display all their messages
+1. Users have a profile page displaying their information
 1. Admins can review complaints
 1. Admins can remove offerings and users
 1. Admins have access to all user information
