@@ -41,7 +41,6 @@ The requirements are categorized into following topics:
 1. Users have a profile page displaying their information
 1. Admins can review complaints
 1. Admins can remove offerings and users
-1. Admins have access to all user information
 
 
 ## Services
