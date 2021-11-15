@@ -67,7 +67,7 @@ The requirements are categorized into following topics:
 1. There is a lower limit of the user balance
 1. The users cannot offer any services when they reach the upper limit of their balance
 1. The users cannot consume any services when they reach the lower limit of their balance
-1. Admins can reset the balance of users
+
 
 ## Events
 1. The events are created by users
